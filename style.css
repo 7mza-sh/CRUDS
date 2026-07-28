@@ -7,7 +7,7 @@
 }
 
 body {
-  background-color: #351212;
+  background-color: #12351F;
   font-family: 'Cairo', sans-serif;
   min-height: 100vh;
   display: flex;
@@ -17,7 +17,7 @@ body {
 
 #Container {
   display: block;
-  width: 55vw;
+  width: 55%;
   margin: 0 auto;
 }
 
