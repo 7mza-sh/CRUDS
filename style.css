@@ -7,9 +7,10 @@
 }
 
 body {
-  background-color: #12351F;
+  background-color: #281235;
   font-family: 'Cairo', sans-serif;
   min-height: 100vh;
+  max-width: 1500px;
   display: flex;
   flex-direction: column;
   align-items: center;
